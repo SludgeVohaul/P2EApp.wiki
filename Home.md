@@ -20,9 +20,9 @@ Movie (meta)data currently imported into Emby (from the Plex point of view):
 
 Planned TODOs:
 * Use Emby's item Locks
-** Backdrops
-** Images
-** Title
+* * Backdrops
+* * Images
+* * Title
 * Import Watched/Unwatched
 
 
