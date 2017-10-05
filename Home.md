@@ -20,6 +20,7 @@ Movie (meta)data currently imported into Emby:
 * Watched (incl. LastPlayedDate and PlayCount)
 
 Planned TODOs:
+* Reworking the command line options (it's a mess). Use -b <plexIP> -y <EmbyIP> -l "<plexLibName>" -m "<embyLibName>"
 * Use Emby's item Locks
     * Backdrops
     * Images
