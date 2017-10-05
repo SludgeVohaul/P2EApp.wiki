@@ -21,7 +21,7 @@ Movie (meta)data currently imported into Emby:
 
 Planned TODOs:
 * Reworking the command line options (it's a mess).
-  Use -b <<plexIP>> -y <EmbyIP> -l "<plexLibName>" -m "<embyLibName>"
+  Use -b PlexIP -y EmbyIP -l "PlexLibName" -m "EmbyLibName"
 * Use Emby's item Locks
     * Backdrops
     * Images
