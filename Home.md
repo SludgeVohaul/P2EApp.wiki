@@ -17,13 +17,13 @@ Movie (meta)data currently imported into Emby (from the Plex point of view):
 * Poster- and Background-image
 * Title
 * Sort Title
+* Watched (incl. LastPlayedDate and PlayCount)
 
 Planned TODOs:
 * Use Emby's item Locks
     * Backdrops
     * Images
     * Title
-* Import Watched/Unwatched
 
 
 Possible TODOs:
