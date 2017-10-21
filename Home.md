@@ -34,4 +34,8 @@ Planned TODOs:
 
 
 Possible TODOs:
-* Import genres
+* Genres
+* Tagline
+* https://emby.media/community/index.php?/topic/51528-developing-a-plex-metadata-exporter-emby-importer-tool-for-movies/?p=501337
+    * Summary/Description
+    * Cast (Actors, director, producer,...)
